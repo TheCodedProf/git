@@ -7,6 +7,7 @@ pub mod iter;
 pub mod merged;
 pub mod pq;
 pub mod record;
+pub mod reftable_table;
 pub mod stack;
 pub mod system;
 pub mod table;

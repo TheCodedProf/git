@@ -1,3 +1,5 @@
+use crate::reftable::reftable_table::ReftableTable;
+
 pub enum ReftableFsckError {
     TableName,
     MaxValue,
