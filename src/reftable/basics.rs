@@ -62,3 +62,9 @@ pub enum HashAlgorithm {
 pub fn hash_size(id: HashAlgorithm) -> u32 {
     todo!()
 }
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
+pub enum ReftableHash {
+    ReftableHashSha1 = 89,
+    ReftableHashSha256 = 247,
+}
