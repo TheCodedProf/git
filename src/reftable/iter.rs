@@ -6,23 +6,21 @@ use crate::reftable::{
     reftable_table::ReftableTable,
 };
 
-pub type Void = ();
-
-pub trait ReftableIteratorVtable {
-    fn seek(&self, iter_arg: &Void, want: &ReftableRecord) -> i16;
-    fn next(&self, iter_arg: &Void, rec: &ReftableRecord) -> i16;
-    fn close(&self, iter_arg: &Void);
+pub trait ReftableIteratorVtable<T> {
+    fn seek(&self, iter_arg: &T, want: &ReftableRecord) -> i16;
+    fn next(&self, iter_arg: &T, rec: &ReftableRecord) -> i16;
+    fn close(&self, iter_arg: &T);
 }
 
-pub fn iterator_seek(it: &ReftableIterator, want: &ReftableRecord) -> i16 {
+pub fn iterator_seek<T>(it: &ReftableIterator<T>, want: &ReftableRecord) -> i16 {
     todo!();
 }
 
-pub fn iterator_next(it: &ReftableIterator, rec: &ReftableRecord) -> i16 {
+pub fn iterator_next<T>(it: &ReftableIterator<T>, rec: &ReftableRecord) -> i16 {
     todo!();
 }
 
-pub fn iterator_set_empty(it: &ReftableIterator) {
+pub fn iterator_set_empty<T>(it: &ReftableIterator<T>) {
     todo!();
 }
 

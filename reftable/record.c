@@ -80,6 +80,7 @@ int reftable_is_block_type(uint8_t typ)
 
 const unsigned char *reftable_ref_record_val1(const struct reftable_ref_record *rec)
 {
+	// Implemented in reftable_record.rs
 	switch (rec->value_type) {
 	case REFTABLE_REF_VAL1:
 		return rec->value.val1;
@@ -92,6 +93,7 @@ const unsigned char *reftable_ref_record_val1(const struct reftable_ref_record *
 
 const unsigned char *reftable_ref_record_val2(const struct reftable_ref_record *rec)
 {
+	// Implemented in reftable_record.rs
 	switch (rec->value_type) {
 	case REFTABLE_REF_VAL2:
 		return rec->value.val2.target_value;
@@ -997,6 +999,7 @@ static int reftable_log_record_cmp_void(const void *_a, const void *_b)
 int reftable_log_record_equal(const struct reftable_log_record *a,
 			      const struct reftable_log_record *b, uint32_t hash_size)
 {
+	// Implemented in reftable_record.rs
 	if (!(null_streq(a->refname, b->refname) &&
 	      a->update_index == b->update_index &&
 	      a->value_type == b->value_type))
@@ -1210,6 +1213,7 @@ int reftable_record_equal(struct reftable_record *a, struct reftable_record *b, 
 
 static int hash_equal(const unsigned char *a, const unsigned char *b, uint32_t hash_size)
 {
+	// Implemented in reftable_basics.rs
 	if (a && b)
 		return !memcmp(a, b, hash_size);
 
@@ -1219,6 +1223,7 @@ static int hash_equal(const unsigned char *a, const unsigned char *b, uint32_t h
 int reftable_ref_record_equal(const struct reftable_ref_record *a,
 			      const struct reftable_ref_record *b, uint32_t hash_size)
 {
+	// Implemented in reftable_record.rs
 	if (!null_streq(a->refname, b->refname))
 		return 0;
 
@@ -1269,6 +1274,7 @@ int reftable_log_record_compare_key(const void *a, const void *b)
 
 int reftable_log_record_is_deletion(const struct reftable_log_record *log)
 {
+	// Implemented in reftable_record.rs
 	return (log->value_type == REFTABLE_LOG_DELETION);
 }
 
