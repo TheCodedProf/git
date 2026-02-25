@@ -1,4 +1,4 @@
-use crate::reftable::basics::ReftableBuf;
+use crate::reftable::reftable_basics::ReftableBuf;
 
 pub const REFTABLE_HASH_SIZE_MAX: usize = 32;
 pub const REFTABLE_HASH_SIZE_SHA1: usize = 20;

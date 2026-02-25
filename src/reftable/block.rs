@@ -1,4 +1,4 @@
-use crate::reftable::{basics::ReftableBuf, blocksource::ReftableBlockData};
+use crate::reftable::{blocksource::ReftableBlockData, reftable_basics::ReftableBuf};
 use libz_sys::z_stream;
 
 pub struct BlockWriter {

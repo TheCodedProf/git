@@ -1,14 +1,14 @@
 use std::ffi::{c_char, c_uchar};
 
 /* A buffer that contains arbitrary byte slices. */
-type ReftableBuf = Vec<c_char>;
+pub type ReftableBuf = Vec<c_char>;
 
 /*
  * Hash functions understood by the reftable library. Note that the values are
  * arbitrary and somewhat random such that we can easily detect cases where the
  * hash hasn't been properly set up.
  */
-enum ReftableHash {
+pub enum ReftableHash {
     ReftableHashSha1 = 89,
     ReftableHashSha256 = 247,
 }

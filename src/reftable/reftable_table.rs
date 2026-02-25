@@ -1,6 +1,6 @@
 use crate::reftable::{
-    basics::ReftableHash, block::ReftableBlock, blocksource::ReftableBlockSource, iter::Void,
-    reftable_iterator::ReftableIterator,
+    block::ReftableBlock, blocksource::ReftableBlockSource, iter::Void,
+    reftable_basics::ReftableHash, reftable_iterator::ReftableIterator,
 };
 
 pub struct ReftableTableOffsets {

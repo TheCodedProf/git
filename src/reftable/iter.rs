@@ -1,7 +1,7 @@
 use crate::reftable::{
-    basics::ReftableBuf,
     block::{BlockIter, ReftableBlock},
     record::ReftableRecord,
+    reftable_basics::ReftableBuf,
     reftable_iterator::ReftableIterator,
     reftable_table::ReftableTable,
 };
